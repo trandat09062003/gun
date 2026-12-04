@@ -1,0 +1,170 @@
+# Material Library for Sung Phun Nano Master Assembly
+
+newmtl Mat_01_Vo_Mat_Tren_Part1
+Kd 0.5800 0.6400 0.7200
+Ka 0.2000 0.2000 0.2000
+Ks 0.5000 0.5000 0.5000
+Ns 32.0
+d 1.0
+
+newmtl Mat_02_Vo_Mat_Duoi_Part2
+Kd 0.3900 0.4500 0.5500
+Ka 0.2000 0.2000 0.2000
+Ks 0.5000 0.5000 0.5000
+Ns 32.0
+d 1.0
+
+newmtl Mat_03_Dong_Co_NEMA17
+Kd 0.1200 0.1600 0.2300
+Ka 0.2000 0.2000 0.2000
+Ks 0.5000 0.5000 0.5000
+Ns 32.0
+d 1.0
+
+newmtl Mat_04_Khop_Noi_Mem
+Kd 0.8000 0.8400 0.8800
+Ka 0.2000 0.2000 0.2000
+Ks 0.5000 0.5000 0.5000
+Ns 32.0
+d 1.0
+
+newmtl Mat_05_Truc_Vit_Me_T8
+Kd 0.8900 0.9100 0.9400
+Ka 0.2000 0.2000 0.2000
+Ks 0.5000 0.5000 0.5000
+Ns 32.0
+d 1.0
+
+newmtl Mat_06_Dai_Oc_Dong_T8
+Kd 0.9200 0.7000 0.0300
+Ka 0.2000 0.2000 0.2000
+Ks 0.5000 0.5000 0.5000
+Ns 32.0
+d 1.0
+
+newmtl Mat_07_Con_Truot_Pittong_Part7
+Kd 0.2300 0.5100 0.9600
+Ka 0.2000 0.2000 0.2000
+Ks 0.5000 0.5000 0.5000
+Ns 32.0
+d 1.0
+
+newmtl Mat_08_Gia_Do_Xy_Lanh_Part9
+Kd 0.1300 0.7700 0.3700
+Ka 0.2000 0.2000 0.2000
+Ks 0.5000 0.5000 0.5000
+Ns 32.0
+d 1.0
+
+newmtl Mat_09_Ga_Dau_Kim_Part10
+Kd 0.9400 0.6300 0.0400
+Ka 0.2000 0.2000 0.2000
+Ks 0.5000 0.5000 0.5000
+Ns 32.0
+d 1.0
+
+newmtl Mat_10_Dau_Sung_Cuc_Am_Part11
+Kd 0.9600 0.9600 0.9600
+Ka 0.2000 0.2000 0.2000
+Ks 0.5000 0.5000 0.5000
+Ns 32.0
+d 1.0
+
+newmtl Mat_11_Vong_Ban_Cuc_Am_Part11B
+Kd 0.8500 0.6500 0.1300
+Ka 0.2000 0.2000 0.2000
+Ks 0.5000 0.5000 0.5000
+Ns 32.0
+d 1.0
+
+newmtl Mat_12_Than_Xy_Lanh
+Kd 0.5000 0.7500 0.9500
+Ka 0.2000 0.2000 0.2000
+Ks 0.5000 0.5000 0.5000
+Ns 32.0
+d 1.0
+
+newmtl Mat_13_Can_Pittong
+Kd 0.9000 0.9000 0.9000
+Ka 0.2000 0.2000 0.2000
+Ks 0.5000 0.5000 0.5000
+Ns 32.0
+d 1.0
+
+newmtl Mat_14_Nap_Mo_Nhanh_Xy_Lanh
+Kd 0.2200 0.6500 0.9000
+Ka 0.2000 0.2000 0.2000
+Ks 0.5000 0.5000 0.5000
+Ns 32.0
+d 1.0
+
+newmtl Mat_15_La_Dong_Tiep_Xuc_Cao_Ap
+Kd 0.8800 0.4500 0.1200
+Ka 0.2000 0.2000 0.2000
+Ks 0.5000 0.5000 0.5000
+Ns 32.0
+d 1.0
+
+newmtl Mat_16_Module_Cao_Ap_7kV
+Kd 0.8500 0.1000 0.1000
+Ka 0.2000 0.2000 0.2000
+Ks 0.5000 0.5000 0.5000
+Ns 32.0
+d 1.0
+
+newmtl Mat_17_Driver_A4988
+Kd 0.8500 0.1500 0.4500
+Ka 0.2000 0.2000 0.2000
+Ks 0.5000 0.5000 0.5000
+Ns 32.0
+d 1.0
+
+newmtl Mat_18_Arduino_Nano
+Kd 0.0500 0.5500 0.8500
+Ka 0.2000 0.2000 0.2000
+Ks 0.5000 0.5000 0.5000
+Ns 32.0
+d 1.0
+
+newmtl Mat_19_Mach_Ha_Ap_Buck_5V
+Kd 0.1000 0.5000 0.8000
+Ka 0.2000 0.2000 0.2000
+Ks 0.5000 0.5000 0.5000
+Ns 32.0
+d 1.0
+
+newmtl Mat_20_Co_Bop_Phun_Nano
+Kd 0.9500 0.6000 0.1000
+Ka 0.2000 0.2000 0.2000
+Ks 0.5000 0.5000 0.5000
+Ns 32.0
+d 1.0
+
+newmtl Mat_21_Chiet_Ap_Toc_Do
+Kd 0.7500 0.7500 0.7500
+Ka 0.2000 0.2000 0.2000
+Ks 0.5000 0.5000 0.5000
+Ns 32.0
+d 1.0
+
+newmtl Mat_22_Cong_Tac_Nguon_KCD1
+Kd 0.8500 0.1000 0.1000
+Ka 0.2000 0.2000 0.2000
+Ks 0.5000 0.5000 0.5000
+Ns 32.0
+d 1.0
+
+newmtl Mat_23_Cong_Nguon_DC_12V
+Kd 0.1000 0.1000 0.1000
+Ka 0.2000 0.2000 0.2000
+Ks 0.5000 0.5000 0.5000
+Ns 32.0
+d 1.0
+
+newmtl Mat_24_Nap_Day_Bang_Baseplate
+Kd 0.2000 0.2500 0.3500
+Ka 0.2000 0.2000 0.2000
+Ks 0.5000 0.5000 0.5000
+Ns 32.0
+d 1.0
+

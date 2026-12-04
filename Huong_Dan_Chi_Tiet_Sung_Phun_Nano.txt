@@ -1,0 +1,77 @@
+========================================================================
+  HƯỚNG DẪN CHI TIẾT LẮP RÁP & VẬN HÀNH SÚNG PHUN SỢI NANO V3 PRO
+========================================================================
+
+1. NGUYÊN LÝ HOẠT ĐỘNG
+------------------------------------------------------------------------
+- Bật công tắc đỏ (KCD1): Cấp nguồn 12V cho A4988 + Module Cao áp, và
+  qua mạch hạ áp Buck 5V nuôi Arduino Nano (ATmega328PB). Lúc này Cao áp
+  đang TẮT để đảm bảo an toàn.
+- Bóp giữ cò súng (D8): Arduino kích bật Cao áp (+7kV ra đầu kim) đồng
+  thời phát xung cho A4988 quay động cơ NEMA 17 đẩy pít-tông bơm dung
+  dịch. Tốc độ bơm chỉnh bằng Chiết áp (A0). Hành trình tối đa 50mm.
+- Thả cò súng: Ngắt Cao áp ngay lập tức và dừng động cơ.
+- Nhấn nút Retract (D9): Tắt Cao áp, động cơ quay ngược lùi pít-tông về
+  vị trí gốc (0mm) để thay ống tiêm mới.
+
+2. SƠ ĐỒ NỐI DÂY CHI TIẾT
+------------------------------------------------------------------------
+[A] Nguồn tổng 12V:
+  - Jack DC (+12V) -> Công tắc đỏ (KCD1) -> Chia 3 nhánh:
+      1) VMOT trên A4988 (gắn tụ 100uF song song VMOT - GND)
+      2) IN+ trên mạch Buck 5V
+      3) Dây Đỏ (+) của Module Cao áp 12V
+  - Jack DC (GND) -> Nối chung GND toàn mạch.
+
+[B] Mạch hạ áp Buck 5V (LM2596):
+  - Chỉnh biến trở trên Buck ra ĐÚNG 5.0V trước khi nối vào Arduino.
+  - OUT+ (5V) -> Chân 5V Arduino Nano, chân VDD A4988, 1 chân bìa Chiết áp.
+  - OUT- (GND) -> GND chung.
+
+[C] Arduino Nano (ATmega328PB) <-> A4988:
+  - D2  <-> DIR
+  - D3  <-> STEP
+  - D4  <-> EN (ENABLE)
+  - D5  <-> MS1
+  - D6  <-> MS2
+  - D7  <-> MS3
+  - RST <-> SLP (Hàn nối tắt 2 chân này với nhau để chống nhiễu cao áp)
+
+[D] A4988 <-> Động cơ bước NEMA 17:
+  - 1A, 1B <-> Cuộn dây A (2 dây thông mạch nhau)
+  - 2A, 2B <-> Cuộn dây B (2 dây thông mạch nhau)
+  - (Nếu motor 6 dây: bỏ trống 2 dây điểm giữa, bọc băng keo điện lại)
+  - Chỉnh biến trở Vref trên A4988 ở mức 0.55V - 0.70V.
+
+[E] Cò súng, Nút bấm & Chiết áp:
+  - Cò súng (Microswitch): Chân C -> D8, Chân NO -> GND (bỏ trống NC).
+  - Nút Retract: 1 chân -> D9, 1 chân -> GND.
+  - Chiết áp: Chân giữa -> A0, 2 chân bìa -> 5V và GND.
+
+[F] Module Cao áp (I/P: 12VDC, O/P: +7kV):
+  - Dây Đỏ (+): Nối +12V (sau công tắc KCD1).
+  - Dây Đen (-): Nối vào chân D của MOSFET (hoặc C của TIP122/2N2222).
+      + Chân S (hoặc E) -> GND.
+      + Chân G (hoặc B) -> qua trở 220 Ohm - 1k Ohm -> chân D11 Arduino.
+      + (Lưu ý: 2N2222 chỉ dùng test nhanh vài giây; chạy thật nên dùng
+        MOSFET IRLZ44N/IRFZ44N hoặc TIP122).
+
+3. CÁCH NỐI 2 DÂY ĐẦU RA CAO ÁP (TRẮNG & XANH)
+------------------------------------------------------------------------
+  - DÂY TRẮNG (vỏ bọc dày, cực dương +7kV):
+    -> Luồn dọc theo thân súng ra đầu nòng, kẹp/nối chắc chắn vào phần
+       kim loại của KIM TIÊM INOX.
+  - DÂY XANH (hoặc xanh-vàng, cực âm cao áp):
+    -> Nối ra Vòng cực âm ở đầu súng (Part 11B) hoặc nối vào Tấm thu mẫu
+       (Collector). Nếu phun tự do không dùng vòng thu thì bọc kín đầu
+       dây hoặc nối về GND nguồn 12V.
+
+4. LƯU Ý AN TOÀN & NẠP CODE
+------------------------------------------------------------------------
+- Nạp code Electrospinning_Gun.ino bằng Arduino IDE (chọn Arduino Nano
+  Old Bootloader hoặc MiniCore ATmega328PB).
+- TUYỆT ĐỐI không rút/cắm dây động cơ khi đang bật nguồn 12V.
+- Giữ dây Trắng (+7kV) cách ly hoàn toàn khỏi dây Xanh, động cơ và
+  mạch Arduino để tránh phóng điện làm nhiễu hoặc cháy mạch.
+========================================================================
+
